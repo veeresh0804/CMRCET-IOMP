@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Datasets
+Dataset/
+testImages/
+
+# Model Files
+model/*.npy
+model/*.hdf5
+# model/*.pckl (Keeping histories)
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Documents
+*.docx
+*.rar
+*.zip
+*.pdf
